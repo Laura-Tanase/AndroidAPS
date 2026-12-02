@@ -26,6 +26,7 @@ private val ADVANCED_FILTERING_SENSORS = setOf(
     SourceSensor.RANDOM,
     SourceSensor.AIDEX_X,
     SourceSensor.AIDEX,
+    SourceSensor.UNKNOWN,
 )
 
 private val FLAT_BG_CHECK_SENSORS = setOf(
@@ -35,5 +36,4 @@ private val FLAT_BG_CHECK_SENSORS = setOf(
     // Juggluco sends the same name for a Glutec sensor read directly and for one relayed by the
     // Glutec cloud, so a reading may have come over a link where a repeated value is possible.
     SourceSensor.GLUTEC,
-    SourceSensor.UNKNOWN,
 )
